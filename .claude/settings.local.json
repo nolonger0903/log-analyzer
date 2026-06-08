@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import openpyxl; wb = openpyxl.load_workbook\\('输入进去的告警—派单信息_已提取序列号.xlsx'\\); print\\('Sheets:', wb.sheetnames\\); [print\\(f'\\\\n--- {s} ---\\\\nColumns \\(row 1\\): {[c.value for c in wb[s][1]]}\\\\nRows: {wb[s].max_row}'\\) for s in wb.sheetnames]\")",
+      "Bash(python/anaconda3/python -c \"import openpyxl; wb = openpyxl.load_workbook\\(r'c:\\\\Users\\\\DELL\\\\PycharmProjects\\\\PythonProject2\\\\输入进去的告警—派单信息_已提取序列号.xlsx'\\); print\\('Sheets:', wb.sheetnames\\); [print\\(f'\\\\n--- {s} ---\\\\nColumns \\(row 1\\): {[c.value for c in wb[s][1]]}\\\\nRows: {wb[s].max_row}'\\) for s in wb.sheetnames]\")",
+      "Bash(where python *)",
+      "Read(//c/Users/DELL/**)",
+      "Read(//c//**)",
+      "Bash(\"C:\\\\Users\\\\DELL\\\\anaconda3\\\\python\" -c \"import openpyxl; print\\('ok'\\)\")",
+      "Bash(\"C:\\\\Users\\\\DELL\\\\anaconda3\\\\python\" -m pip install openpyxl)",
+      "Bash(\"C:\\\\Users\\\\DELL\\\\anaconda3\\\\python\" \"c:\\\\Users\\\\DELL\\\\PycharmProjects\\\\PythonProject2\\\\match_alert_data.py\")"
+    ]
+  }
+}
